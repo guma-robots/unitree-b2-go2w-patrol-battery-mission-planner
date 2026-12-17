@@ -1,0 +1,12 @@
+{
+  "mission_name": "petrochemical_zone1_cold_overload_reject",
+  "platform_profile": "go2w",
+  "route_distance_km": 5.5,
+  "payload_kg": 9.5,
+  "avg_grade_pct": 9.0,
+  "ambient_temp_c": -18.0,
+  "start_soc_pct": 88.0,
+  "reserve_floor_pct": 20.0,
+  "hazardous_zone": "atex_ex",
+  "certified_ex_unit": false
+}

@@ -1,0 +1,12 @@
+{
+  "mission_name": "logistics_park_b2w_4km_loop",
+  "platform_profile": "b2w",
+  "route_distance_km": 4.2,
+  "payload_kg": 6.0,
+  "avg_grade_pct": 4.0,
+  "ambient_temp_c": 16.0,
+  "start_soc_pct": 96.0,
+  "reserve_floor_pct": 20.0,
+  "hazardous_zone": "none",
+  "certified_ex_unit": false
+}

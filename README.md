@@ -9,6 +9,15 @@
 
 A pure-Python, zero-dependency static energy and compliance planner for Unitree `B2`, `B2-W`, and `Go2-W` industrial patrol deployments. Compute route `Wh/km` adjusted for payload mass and terrain grade, apply cold-weather battery capacity derating, estimate maximum safe range and 8-hour shift recharge counts, and strictly block non-certified standard `IP67` units from entering `ATEX / Ex` explosive gas/dust zones.
 
+<!-- HERO_VISUAL_30S:START -->
+<table>
+  <tr>
+    <td width="34%"><img src="https://robotandpet.com/api/v1/assets/real-shots/b2-hz-front.webp" alt="Unitree B2 industrial patrol hardware"></td>
+    <td><strong>30-Second B2 Patrol Energy Check:</strong><br><code>git clone https://github.com/guma-robots/unitree-b2-go2w-patrol-battery-mission-planner.git &amp;&amp; cd unitree-b2-go2w-patrol-battery-mission-planner &amp;&amp; PYTHONPATH=src python3 -m unitree_patrol_energy.cli demo</code><br><br>Note: standard <code>B2</code> / <code>B2-W</code> / <code>Go2-W</code> are <code>IP67</code> only (non-ATEX); Zone 1/2 requires <code>B2-Ex</code> · <a href="https://www.lllrobots.com/studio-demo/?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-b2-go2w-patrol-battery-mission-planner"><strong>Robots Studio Demo</strong></a> · <a href="https://robotandpet.com/en/guides/48-point-video-inspection.html?utm_source=github&utm_medium=readme_hero&utm_campaign=unitree-b2-go2w-patrol-battery-mission-planner"><strong>48-Pt Used B2</strong></a></td>
+  </tr>
+</table>
+<!-- HERO_VISUAL_30S:END -->
+
 ## Platform Profiles & IP67 vs. Ex Compliance
 
 | Platform | Pack Energy | Base Draw (`Wh/km`) | Payload Cap | Default Ingress Rating | `ATEX / Ex` Zone Rule |
